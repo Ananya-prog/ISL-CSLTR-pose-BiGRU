@@ -1,0 +1,6 @@
+model,folds,params,test_videos,val_mean,test_mean,test_std,f1_mean,top3_mean
+RGB EfficientViT-B0 + BiGRU (video-disjoint),5,564834,480,6.04,4.38,1.36,2.96,14.58
+"ST-GCN, keypoints (video-disjoint)",5,346069,480,28.33,25.62,5.29,20.74,44.38
+"BiGRU, final configuration (video-disjoint, seed 42)",5,282466,480,47.29,44.79,4.17,37.15,65.0
+BiGRU (leave-one-folder-out),7,282466,595,45.33,41.13,22.39,35.36,55.55
+TCN (leave-one-folder-out),7,380386,595,44.76,40.2,22.51,34.38,56.98

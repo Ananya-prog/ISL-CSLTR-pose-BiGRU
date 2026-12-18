@@ -1,0 +1,45 @@
+{
+  "tag": "efficientvit_b0_transformer_attention_residual_center_L2_H4_lr0.0003_f0_s42",
+  "args": {
+    "backbone": "efficientvit_b0",
+    "fold": 0,
+    "seed": 42,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "no_pe": false,
+    "center": true,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.0003,
+    "epochs": 60,
+    "tag": null
+  },
+  "best_epoch": 1,
+  "train_time_s": 26.355576276779175,
+  "params": {
+    "projection": 164224,
+    "temporal": 267264,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 519266
+  },
+  "test_clip": {
+    "accuracy": 0.013569937369519834,
+    "macro_precision": 0.014895576620071104,
+    "macro_recall": 0.01921559343434343,
+    "macro_f1": 0.008762175735927446,
+    "n": 958,
+    "n_classes": 96,
+    "top3": 0.03653444676409186
+  },
+  "test_video": {
+    "accuracy": 0.010416666666666666,
+    "macro_precision": 0.0026041666666666665,
+    "macro_recall": 0.010416666666666666,
+    "macro_f1": 0.004166666666666667,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.03125
+  }
+}

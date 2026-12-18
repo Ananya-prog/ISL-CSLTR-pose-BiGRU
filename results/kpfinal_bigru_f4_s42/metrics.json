@@ -1,0 +1,46 @@
+{
+  "tag": "kpfinal_bigru_f4_s42",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 4,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": true,
+    "temporal": "bigru",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kpabl2_bigru_f4"
+  },
+  "best_epoch": 11,
+  "best_val_acc": 0.4895833333333333,
+  "train_time_s": 157.61668753623962,
+  "params": {
+    "projection": 45696,
+    "temporal": 148992,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 282466
+  },
+  "test_video": {
+    "accuracy": 0.5,
+    "macro_precision": 0.3914930555555555,
+    "macro_recall": 0.5,
+    "macro_f1": 0.42430555555555555,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.6875
+  },
+  "reused_from": "kpabl2_bigru_f4"
+}

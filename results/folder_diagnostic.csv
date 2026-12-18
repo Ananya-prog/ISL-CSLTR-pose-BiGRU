@@ -1,0 +1,5 @@
+model,unit,test_predictions,errors,errors_to_same_folder_pct,expected_if_random_pct
+"RGB clip model, Transformer (fold 0, clips)",clips,958,957,96.9,62.5
+RGB EfficientViT-B0 + Transformer (whole video),videos,480,466,91.0,60.7
+RGB EfficientViT-B0 + BiGRU (whole video),videos,480,459,94.8,60.7
+Keypoints + BiGRU (final model),videos,480,265,75.5,59.2

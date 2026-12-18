@@ -1,0 +1,47 @@
+{
+  "tag": "leak_efficientvit_b0_old",
+  "args": {
+    "backbone": "efficientvit_b0",
+    "fold": 0,
+    "seed": 42,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "no_pe": false,
+    "center": false,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.0003,
+    "epochs": 60,
+    "patience": 10,
+    "splits_csv": "Expanded_Dataset\\clips_leaky.csv",
+    "tag": "leak_efficientvit_b0_old"
+  },
+  "best_epoch": 29,
+  "train_time_s": 550.5074324607849,
+  "params": {
+    "projection": 164224,
+    "temporal": 267264,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 519266
+  },
+  "test_clip": {
+    "accuracy": 0.9979381443298969,
+    "macro_precision": 0.9982968589859529,
+    "macro_recall": 0.9976738038593709,
+    "macro_f1": 0.9978217285539098,
+    "n": 2910,
+    "n_classes": 97,
+    "top3": 1.0
+  },
+  "test_video": {
+    "accuracy": 0.9964093357271095,
+    "macro_precision": 0.9972385861561119,
+    "macro_recall": 0.9968090328915071,
+    "macro_f1": 0.9967894648307019,
+    "n": 557,
+    "n_classes": 97,
+    "top3": 1.0
+  }
+}

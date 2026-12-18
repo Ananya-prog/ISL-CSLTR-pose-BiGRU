@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.idea/
+saved_features/
+results/screenshots/
+results/live_kp_*.csv
+*.pth
+!results/kpabl2_bigru_f0/best.pth

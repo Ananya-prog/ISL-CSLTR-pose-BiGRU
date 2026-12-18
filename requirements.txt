@@ -1,0 +1,11 @@
+torch==2.4.1
+torchvision
+timm==1.0.28
+mediapipe==0.8.9
+opencv-contrib-python
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow

@@ -1,0 +1,32 @@
+{
+  "checkpoint": "results/kpfinal_bigru_f0_s42/best.pth",
+  "input": "1 x 32 x 354",
+  "handshape": true,
+  "velocity": true,
+  "params": {
+    "projection": 45696,
+    "temporal": 148992,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 282466
+  },
+  "flops_per_sentence": 13021440,
+  "model_latency": {
+    "cpu": {
+      "median_ms": 5.4123000000001475,
+      "p95_ms": 8.36336000000024,
+      "device_name": "CPU"
+    },
+    "cuda": {
+      "median_ms": 1.4389499999998279,
+      "p95_ms": 1.773415000000078,
+      "device_name": "NVIDIA GeForce MX230"
+    }
+  },
+  "mediapipe_holistic_cpu": {
+    "frames_timed": 180,
+    "median_ms": 36.81865000000073,
+    "p95_ms": 45.518139999999796,
+    "max_sustainable_fps": 27.16014845737093
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "tag": "kprev_rgb_bigru_f4",
+  "args": {
+    "backbone": "efficientvit_b0",
+    "fold": 4,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": false,
+    "no_face": false,
+    "splits": "Expanded_Dataset\\clips_split.csv",
+    "temporal": "bigru",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kprev_rgb_bigru_f4"
+  },
+  "best_epoch": 12,
+  "best_val_acc": 0.07291666666666667,
+  "train_time_s": 92.30246233940125,
+  "params": {
+    "projection": 328064,
+    "temporal": 148992,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 564834
+  },
+  "test_video": {
+    "accuracy": 0.052083333333333336,
+    "macro_precision": 0.01944444444444444,
+    "macro_recall": 0.052083333333333336,
+    "macro_f1": 0.027777777777777776,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.16666666666666666
+  }
+}

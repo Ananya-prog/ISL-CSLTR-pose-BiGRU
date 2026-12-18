@@ -1,0 +1,45 @@
+{
+  "tag": "kpabl2_mean_pooling_f0",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 0,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": true,
+    "temporal": "transformer",
+    "pooling": "mean",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kpabl2_mean_pooling_f0"
+  },
+  "best_epoch": 30,
+  "best_val_acc": 0.3854166666666667,
+  "train_time_s": 422.0866930484772,
+  "params": {
+    "projection": 45696,
+    "temporal": 269312,
+    "pooling": 0,
+    "classifier": 79201,
+    "total_trainable": 394209
+  },
+  "test_video": {
+    "accuracy": 0.3125,
+    "macro_precision": 0.234375,
+    "macro_recall": 0.3125,
+    "macro_f1": 0.2564484126984127,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.5729166666666666
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "tag": "lofo_bigru_f6",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 6,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": true,
+    "no_face": false,
+    "splits": "Expanded_Dataset/clips_split_lofo.csv",
+    "temporal": "bigru",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "lofo_bigru_f6"
+  },
+  "best_epoch": 8,
+  "best_val_acc": 0.27631578947368424,
+  "train_time_s": 178.95131731033325,
+  "params": {
+    "projection": 45696,
+    "temporal": 148992,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 282466
+  },
+  "test_video": {
+    "accuracy": 0.2967032967032967,
+    "macro_precision": 0.23717948717948717,
+    "macro_recall": 0.2967032967032967,
+    "macro_f1": 0.25295656724228155,
+    "n": 91,
+    "n_classes": 91,
+    "top3": 0.38461538461538464
+  }
+}

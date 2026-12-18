@@ -1,0 +1,7 @@
+{
+  "rows": 29100,
+  "unique_clips": 6138,
+  "duplicate_rows_pct": 78.90721649484536,
+  "test_rows_with_identical_clip_in_train_pct": 93.47079037800687,
+  "test_rows_whose_video_is_in_train_pct": 100.0
+}

@@ -1,0 +1,45 @@
+{
+  "tag": "keypoints_transformer_attention_residual_L2_H4_lr0.0003_f0_s42",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 0,
+    "seed": 42,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "no_pe": false,
+    "center": false,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.0003,
+    "epochs": 60,
+    "tag": null
+  },
+  "best_epoch": 8,
+  "train_time_s": 37.28600239753723,
+  "params": {
+    "projection": 17792,
+    "temporal": 267264,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 372834
+  },
+  "test_clip": {
+    "accuracy": 0.22233820459290188,
+    "macro_precision": 0.20715739502171307,
+    "macro_recall": 0.24982107297539402,
+    "macro_f1": 0.1977527005476888,
+    "n": 958,
+    "n_classes": 96,
+    "top3": 0.40396659707724425
+  },
+  "test_video": {
+    "accuracy": 0.2916666666666667,
+    "macro_precision": 0.22405753968253964,
+    "macro_recall": 0.2916666666666667,
+    "macro_f1": 0.24169146825396823,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.53125
+  }
+}

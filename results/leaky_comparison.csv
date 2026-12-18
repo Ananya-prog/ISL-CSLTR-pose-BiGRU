@@ -1,0 +1,5 @@
+features,protocol,test_clip_acc,test_clip_macro_f1,test_video_acc
+RGB EfficientViT-B0,Old: random clip split + duplicates,99.79,99.78,99.64
+RGB EfficientViT-B0,New: video-disjoint (fold 0),0.1,0.02,0.0
+Keypoints,Old: random clip split + duplicates,99.55,99.55,99.46
+Keypoints,New: video-disjoint (fold 0),22.23,19.78,29.17

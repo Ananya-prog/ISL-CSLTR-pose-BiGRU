@@ -1,0 +1,47 @@
+{
+  "tag": "leak_keypoints_old",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 0,
+    "seed": 42,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "no_pe": false,
+    "center": false,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.0003,
+    "epochs": 60,
+    "patience": 10,
+    "splits_csv": "Expanded_Dataset\\clips_leaky.csv",
+    "tag": "leak_keypoints_old"
+  },
+  "best_epoch": 46,
+  "train_time_s": 670.0655353069305,
+  "params": {
+    "projection": 17792,
+    "temporal": 267264,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 372834
+  },
+  "test_clip": {
+    "accuracy": 0.99553264604811,
+    "macro_precision": 0.995780391820207,
+    "macro_recall": 0.9954061202653567,
+    "macro_f1": 0.9954641406999912,
+    "n": 2910,
+    "n_classes": 97,
+    "top3": 0.9996563573883162
+  },
+  "test_video": {
+    "accuracy": 0.9946140035906643,
+    "macro_precision": 0.9959499263622975,
+    "macro_recall": 0.994747177221404,
+    "macro_f1": 0.9949567042350547,
+    "n": 557,
+    "n_classes": 97,
+    "top3": 0.9982046678635548
+  }
+}

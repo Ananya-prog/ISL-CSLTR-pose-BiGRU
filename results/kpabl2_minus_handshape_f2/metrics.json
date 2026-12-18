@@ -1,0 +1,45 @@
+{
+  "tag": "kpabl2_minus_handshape_f2",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 2,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": false,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kpabl2_minus_handshape_f2"
+  },
+  "best_epoch": 13,
+  "best_val_acc": 0.40625,
+  "train_time_s": 159.5293004512787,
+  "params": {
+    "projection": 34944,
+    "temporal": 269312,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 392034
+  },
+  "test_video": {
+    "accuracy": 0.375,
+    "macro_precision": 0.2881944444444444,
+    "macro_recall": 0.375,
+    "macro_f1": 0.3142361111111111,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.5625
+  }
+}

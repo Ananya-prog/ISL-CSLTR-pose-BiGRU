@@ -1,0 +1,45 @@
+{
+  "tag": "kpdepth2_L6_f3",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 3,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": true,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 6,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kpdepth2_L6_f3"
+  },
+  "best_epoch": 12,
+  "best_val_acc": 0.375,
+  "train_time_s": 268.4824478626251,
+  "params": {
+    "projection": 45696,
+    "temporal": 799232,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 932706
+  },
+  "test_video": {
+    "accuracy": 0.23958333333333334,
+    "macro_precision": 0.1640625,
+    "macro_recall": 0.23958333333333334,
+    "macro_f1": 0.1847222222222222,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.5208333333333334
+  }
+}

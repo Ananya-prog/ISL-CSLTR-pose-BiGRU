@@ -1,0 +1,44 @@
+{
+  "tag": "main_f1_s123",
+  "args": {
+    "backbone": "efficientvit_b0",
+    "fold": 1,
+    "seed": 123,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "no_pe": false,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.0003,
+    "epochs": 60,
+    "tag": "main_f1_s123"
+  },
+  "best_epoch": 2,
+  "train_time_s": 34.06282305717468,
+  "params": {
+    "projection": 164224,
+    "temporal": 267264,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 519266
+  },
+  "test_clip": {
+    "accuracy": 0.02465483234714004,
+    "macro_precision": 0.008086917562724014,
+    "macro_recall": 0.020380434782608696,
+    "macro_f1": 0.009789737654320988,
+    "n": 1014,
+    "n_classes": 96,
+    "top3": 0.047337278106508875
+  },
+  "test_video": {
+    "accuracy": 0.020833333333333332,
+    "macro_precision": 0.006076388888888888,
+    "macro_recall": 0.020833333333333332,
+    "macro_f1": 0.009375,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.03125
+  }
+}

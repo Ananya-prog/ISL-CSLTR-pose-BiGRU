@@ -1,0 +1,14 @@
+family,compared_with_final,paired_predictions,acc_final_pct,acc_other_pct,difference_points,ci95_low,ci95_high,only_final_correct,only_other_correct,mcnemar_p,corrected_t_p,folds_final_better,folds,mcnemar_p_holm
+A_encoders,TCN,480,44.7917,43.9583,0.8333,-3.125,4.7917,48,44,0.7547,0.7936,3,5,0.7547
+A_encoders,ST-GCN,480,44.7917,25.625,19.1667,14.375,23.75,122,30,0.0,0.0237,5,5,0.0
+A_encoders,Transformer (default),480,44.7917,36.875,7.9167,3.9583,12.0833,71,33,0.0002,0.0507,5,5,0.0007
+A_encoders,Transformer (best on validation: linear head),480,44.7917,41.875,2.9167,-1.25,7.0833,59,45,0.2022,0.4548,3,5,0.4043
+A_encoders,LSTM + mean pooling + linear head,480,44.7917,29.375,15.4167,11.0417,20.0,105,31,0.0,0.0736,4,5,0.0
+A_encoders,RGB EfficientViT-B0 + BiGRU,480,44.7917,4.375,40.4167,35.625,45.2083,203,9,0.0,0.0002,5,5,0.0
+A_encoders,RGB EfficientViT-B0 + Transformer,480,44.7917,2.9167,41.875,37.5,46.2552,203,2,0.0,0.0001,5,5,0.0
+B_bigru_ablation,- augmentation,480,44.7917,43.5417,1.25,-1.6667,4.1667,29,23,0.4885,0.6309,3,5,0.4885
+B_bigru_ablation,- velocity,480,44.7917,42.2917,2.5,-1.25,6.25,50,38,0.2408,0.2764,3,5,0.4816
+B_bigru_ablation,- hand shape,480,44.7917,41.4583,3.3333,-1.0417,7.7083,63,47,0.1523,0.4249,3,5,0.457
+B_bigru_ablation,residual head -> linear,480,44.7917,40.8333,3.9583,0.2083,7.7083,52,33,0.0503,0.2494,4,5,0.201
+B_bigru_ablation,attention -> mean pooling,480,44.7917,37.0833,7.7083,3.75,11.6667,66,29,0.0002,0.207,4,5,0.0009
+C_lofo,TCN,595,43.6975,42.6891,1.0084,-2.521,4.5378,60,54,0.6398,,3,7,0.6398

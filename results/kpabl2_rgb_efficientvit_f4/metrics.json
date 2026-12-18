@@ -1,0 +1,45 @@
+{
+  "tag": "kpabl2_rgb_efficientvit_f4",
+  "args": {
+    "backbone": "efficientvit_b0",
+    "fold": 4,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": false,
+    "temporal": "transformer",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kpabl2_rgb_efficientvit_f4"
+  },
+  "best_epoch": 9,
+  "best_val_acc": 0.07291666666666667,
+  "train_time_s": 91.72657704353333,
+  "params": {
+    "projection": 328064,
+    "temporal": 269312,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 685154
+  },
+  "test_video": {
+    "accuracy": 0.041666666666666664,
+    "macro_precision": 0.021701388888888885,
+    "macro_recall": 0.041666666666666664,
+    "macro_f1": 0.02673611111111111,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.13541666666666666
+  }
+}

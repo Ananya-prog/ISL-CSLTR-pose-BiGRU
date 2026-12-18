@@ -1,0 +1,47 @@
+{
+  "tag": "kprev_stgcn_f4",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 4,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": true,
+    "no_face": false,
+    "splits": "Expanded_Dataset\\clips_split.csv",
+    "temporal": "stgcn",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "kprev_stgcn_f4"
+  },
+  "best_epoch": 10,
+  "best_val_acc": 0.2708333333333333,
+  "train_time_s": 1282.1014630794525,
+  "params": {
+    "projection": 0,
+    "temporal": 258291,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 346069
+  },
+  "test_video": {
+    "accuracy": 0.25,
+    "macro_precision": 0.18663194444444442,
+    "macro_recall": 0.25,
+    "macro_f1": 0.20555555555555557,
+    "n": 96,
+    "n_classes": 96,
+    "top3": 0.4479166666666667
+  }
+}

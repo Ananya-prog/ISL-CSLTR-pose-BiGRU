@@ -1,0 +1,47 @@
+{
+  "tag": "lofo_tcn_f1",
+  "args": {
+    "backbone": "keypoints",
+    "fold": 1,
+    "seed": 42,
+    "frames": 32,
+    "no_aug": false,
+    "no_velocity": false,
+    "no_pe": false,
+    "handshape": true,
+    "no_face": false,
+    "splits": "Expanded_Dataset/clips_split_lofo.csv",
+    "temporal": "tcn",
+    "pooling": "attention",
+    "head": "residual",
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "epochs": 60,
+    "patience": 10,
+    "repeats": 10,
+    "tta": 5,
+    "tag": "lofo_tcn_f1"
+  },
+  "best_epoch": 27,
+  "best_val_acc": 0.6702127659574468,
+  "train_time_s": 401.47134041786194,
+  "params": {
+    "projection": 45696,
+    "temporal": 246912,
+    "pooling": 8577,
+    "classifier": 79201,
+    "total_trainable": 380386
+  },
+  "test_video": {
+    "accuracy": 0.18181818181818182,
+    "macro_precision": 0.16363636363636364,
+    "macro_recall": 0.18181818181818182,
+    "macro_f1": 0.16969696969696968,
+    "n": 55,
+    "n_classes": 55,
+    "top3": 0.3090909090909091
+  }
+}

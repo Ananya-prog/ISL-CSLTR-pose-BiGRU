@@ -1,0 +1,5 @@
+variant,runs,trainable_params,val_acc_mean,video_acc_mean,macro_f1_mean,macro_precision_mean,macro_recall_mean,top3_mean,val_acc_std,video_acc_std,macro_f1_std,macro_precision_std,macro_recall_std,top3_std
+H16,5,402786,40.83,39.38,33.17,30.52,39.38,58.75,1.36,3.24,2.81,2.79,3.24,5.19
+H2,5,402786,41.04,34.38,28.06,25.42,34.38,55.42,4.21,2.33,1.93,1.76,2.33,5.72
+H4,5,402786,41.04,36.88,30.48,27.93,36.88,57.29,3.34,4.64,4.29,4.33,4.64,5.46
+H8,5,402786,39.58,37.29,30.87,28.14,37.29,57.71,2.21,2.26,2.13,2.4,2.26,4.81

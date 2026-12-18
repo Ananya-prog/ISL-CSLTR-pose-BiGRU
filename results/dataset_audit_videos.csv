@@ -1,0 +1,664 @@
+sentence,video,files,images,unreadable,status
+He is going into the room,1,23,22,0,usable
+He is going into the room,2,20,20,0,usable
+He is going into the room,3,37,36,0,usable
+He is going into the room,4,32,31,0,usable
+He is going into the room,5,41,40,0,usable
+He is going into the room,6,33,32,0,usable
+He is going into the room,7,36,35,0,usable
+This place is beautiful,1,32,31,0,usable
+This place is beautiful,2,23,22,0,usable
+This place is beautiful,3,21,20,0,usable
+This place is beautiful,4,41,40,0,usable
+This place is beautiful,5,53,52,0,usable
+This place is beautiful,6,40,39,0,usable
+This place is beautiful,7,47,46,0,usable
+are you free today,1,23,22,0,usable
+are you free today,2,13,12,0,too short (<16 frames)
+are you free today,3,43,42,0,usable
+are you free today,4,33,32,0,usable
+are you free today,5,41,40,0,usable
+are you free today,6,35,34,0,usable
+are you free today,7,49,48,0,usable
+are you hiding something,1,23,22,0,usable
+are you hiding something,2,23,22,0,usable
+are you hiding something,3,35,34,0,usable
+are you hiding something,4,37,36,0,usable
+are you hiding something,5,43,42,0,usable
+are you hiding something,6,21,20,0,usable
+are you hiding something,7,40,39,0,usable
+bring water for me,1,21,21,0,usable
+bring water for me,2,21,21,0,usable
+bring water for me,3,47,47,0,usable
+bring water for me,4,37,37,0,usable
+bring water for me,5,36,36,0,usable
+bring water for me,6,40,40,0,usable
+bring water for me,7,39,39,0,usable
+can i help you,1,23,22,0,usable
+can i help you,2,16,15,0,too short (<16 frames)
+can i help you,3,32,31,0,usable
+can i help you,4,23,22,0,usable
+can i help you,5,30,29,0,usable
+can i help you,6,27,26,0,usable
+can i help you,7,29,28,0,usable
+can you repeat that please,1,41,41,0,usable
+can you repeat that please,2,11,11,0,too short (<16 frames)
+can you repeat that please,3,44,44,0,usable
+can you repeat that please,4,37,37,0,usable
+can you repeat that please,5,40,40,0,usable
+can you repeat that please,6,41,41,0,usable
+can you repeat that please,7,44,44,0,usable
+comb your hair,1,19,18,0,usable
+comb your hair,2,14,13,0,too short (<16 frames)
+comb your hair,3,21,20,0,usable
+comb your hair,4,23,22,0,usable
+comb your hair,5,33,32,0,usable
+comb your hair,6,24,23,0,usable
+comb your hair,7,24,23,0,usable
+congratulations,1,15,14,0,too short (<16 frames)
+congratulations,2,15,14,0,too short (<16 frames)
+congratulations,3,16,15,0,too short (<16 frames)
+congratulations,4,18,17,0,usable
+congratulations,5,23,22,0,usable
+congratulations,6,18,17,0,usable
+congratulations,7,25,24,0,usable
+could you please talk slower,1,31,31,0,usable
+could you please talk slower,2,21,21,0,usable
+could you please talk slower,3,48,48,0,usable
+could you please talk slower,4,42,42,0,usable
+could you please talk slower,5,48,48,0,usable
+could you please talk slower,6,46,46,0,usable
+could you please talk slower,7,57,57,0,usable
+do me a favour,1,23,22,0,usable
+do me a favour,2,16,15,0,too short (<16 frames)
+do me a favour,3,21,20,0,usable
+do me a favour,4,23,22,0,usable
+do me a favour,5,32,31,0,usable
+do me a favour,6,26,25,0,usable
+do me a favour,7,29,28,0,usable
+do not abuse him,1,23,22,0,usable
+do not abuse him,2,10,9,0,too short (<16 frames)
+do not abuse him,3,22,21,0,usable
+do not abuse him,5,28,27,0,usable
+do not abuse him,6,20,19,0,usable
+do not abuse him,7,23,22,0,usable
+do not be stubborn,1,29,28,0,usable
+do not be stubborn,2,23,22,0,usable
+do not be stubborn,3,21,20,0,usable
+do not be stubborn,4,37,36,0,usable
+do not be stubborn,5,44,43,0,usable
+do not be stubborn,6,35,34,0,usable
+do not hurt me,1,21,20,0,usable
+do not hurt me,2,15,14,0,too short (<16 frames)
+do not hurt me,3,29,28,0,usable
+do not hurt me,4,24,23,0,usable
+do not hurt me,5,21,20,0,usable
+do not hurt me,6,23,22,0,usable
+do not hurt me,7,33,32,0,usable
+do not make me angry,1,32,31,0,usable
+do not make me angry,2,23,22,0,usable
+do not make me angry,3,21,20,0,usable
+do not make me angry,4,41,40,0,usable
+do not make me angry,5,45,44,0,usable
+do not make me angry,6,40,39,0,usable
+do not make me angry,7,39,38,0,usable
+do not take it to the heart,1,32,31,0,usable
+do not take it to the heart,2,23,22,0,usable
+do not take it to the heart,3,20,20,0,usable
+do not take it to the heart,4,50,49,0,usable
+do not take it to the heart,5,51,50,0,usable
+do not take it to the heart,6,47,46,0,usable
+do not take it to the heart,7,46,45,0,usable
+do not worry,1,19,18,0,usable
+do not worry,2,19,18,0,usable
+do not worry,3,23,22,0,usable
+do not worry,4,25,24,0,usable
+do not worry,5,24,23,0,usable
+do not worry,6,22,21,0,usable
+do not worry,7,25,24,0,usable
+do you need something,1,23,22,0,usable
+do you need something,2,23,22,0,usable
+do you need something,4,21,20,0,usable
+do you need something,5,65,64,0,usable
+do you need something,6,60,59,0,usable
+do you need something,7,58,57,0,usable
+go and sleep,1,23,22,0,usable
+go and sleep,2,23,22,0,usable
+go and sleep,3,21,20,0,usable
+go and sleep,4,29,28,0,usable
+go and sleep,5,38,37,0,usable
+go and sleep,6,42,41,0,usable
+go and sleep,7,38,37,0,usable
+had your food,1,14,13,0,too short (<16 frames)
+had your food,2,14,13,0,too short (<16 frames)
+had your food,3,23,22,0,usable
+had your food,4,21,20,0,usable
+had your food,5,23,22,0,usable
+had your food,6,22,21,0,usable
+had your food,7,25,24,0,usable
+he came by train,1,23,22,0,usable
+he came by train,2,13,12,0,too short (<16 frames)
+he came by train,3,20,19,0,usable
+he came by train,4,22,21,0,usable
+he came by train,5,26,25,0,usable
+he came by train,6,24,23,0,usable
+he came by train,7,28,27,0,usable
+he is on the way,1,23,22,0,usable
+he is on the way,2,23,22,0,usable
+he is on the way,3,20,19,0,usable
+he is on the way,5,92,91,0,usable
+he is on the way,6,95,94,0,usable
+he is on the way,7,74,73,0,usable
+he she is my friend,1,32,31,0,usable
+he she is my friend,2,23,22,0,usable
+he she is my friend,3,38,37,0,usable
+he she is my friend,4,20,20,0,usable
+he she is my friend,5,35,34,0,usable
+he she is my friend,6,33,32,0,usable
+he she is my friend,7,40,39,0,usable
+help me,1,11,11,0,too short (<16 frames)
+help me,2,11,11,0,too short (<16 frames)
+help me,3,42,42,0,usable
+help me,4,34,34,0,usable
+help me,5,31,31,0,usable
+help me,6,29,29,0,usable
+help me,7,40,40,0,usable
+hi how are you,1,41,41,0,usable
+hi how are you,2,31,31,0,usable
+hi how are you,3,63,63,0,usable
+hi how are you,4,42,42,0,usable
+hi how are you,5,44,44,0,usable
+hi how are you,6,37,37,0,usable
+hi how are you,7,45,45,0,usable
+how are things,1,81,80,0,usable
+how are things,2,23,22,0,usable
+how are things,3,21,20,0,usable
+how are things,5,120,119,0,usable
+how are things,6,132,131,0,usable
+how are things,7,148,147,0,usable
+how can i help you,1,21,21,0,usable
+how can i help you,2,11,11,0,too short (<16 frames)
+how can i help you,3,37,37,0,usable
+how can i help you,4,35,35,0,usable
+how can i help you,5,39,39,0,usable
+how can i help you,6,37,37,0,usable
+how can i help you,7,54,54,0,usable
+how can i trust you,1,32,31,0,usable
+how can i trust you,2,23,22,0,usable
+how can i trust you,3,21,20,0,usable
+how can i trust you,4,41,40,0,usable
+how can i trust you,5,64,63,0,usable
+how can i trust you,6,52,51,0,usable
+how can i trust you,7,48,47,0,usable
+how dare you,1,14,13,0,too short (<16 frames)
+how dare you,2,25,24,0,usable
+how dare you,3,23,22,0,usable
+how dare you,4,20,19,0,usable
+how dare you,5,24,23,0,usable
+how dare you,6,20,19,0,usable
+how dare you,7,23,22,0,usable
+how old are you,1,21,21,0,usable
+how old are you,2,21,21,0,usable
+how old are you,3,44,44,0,usable
+how old are you,4,39,39,0,usable
+how old are you,5,33,33,0,usable
+how old are you,6,35,35,0,usable
+how old are you,7,45,45,0,usable
+i am (age),1,21,21,0,usable
+i am (age),2,30,30,0,usable
+i am (age),3,26,26,0,usable
+i am (age),4,29,29,0,usable
+i am (age),5,27,27,0,usable
+i am (age),6,35,35,0,usable
+i am afraid of that,1,23,22,0,usable
+i am afraid of that,2,23,22,0,usable
+i am afraid of that,3,21,20,0,usable
+i am afraid of that,4,35,34,0,usable
+i am afraid of that,5,43,42,0,usable
+i am afraid of that,6,32,31,0,usable
+i am afraid of that,7,34,33,0,usable
+i am crying,1,23,22,0,usable
+i am crying,2,20,20,0,usable
+i am crying,3,24,23,0,usable
+i am crying,4,32,31,0,usable
+i am crying,5,28,27,0,usable
+i am crying,6,23,22,0,usable
+i am crying,7,29,28,0,usable
+i am feeling bored,1,20,20,0,usable
+i am feeling bored,2,30,29,0,usable
+i am feeling bored,3,29,28,0,usable
+i am feeling bored,4,23,22,0,usable
+i am feeling bored,5,36,35,0,usable
+i am feeling bored,6,35,34,0,usable
+i am feeling bored,7,30,29,0,usable
+i am feeling cold,1,16,15,0,too short (<16 frames)
+i am feeling cold,2,16,15,0,too short (<16 frames)
+i am feeling cold,3,22,21,0,usable
+i am feeling cold,4,23,22,0,usable
+i am feeling cold,5,24,23,0,usable
+i am feeling cold,6,24,23,0,usable
+i am feeling cold,7,24,23,0,usable
+i am fine. thank you sir,1,14,13,0,too short (<16 frames)
+i am fine. thank you sir,2,10,9,0,too short (<16 frames)
+i am fine. thank you sir,3,23,22,0,usable
+i am fine. thank you sir,4,19,18,0,usable
+i am fine. thank you sir,5,24,23,0,usable
+i am fine. thank you sir,6,18,17,0,usable
+i am fine. thank you sir,7,23,22,0,usable
+i am hungry,1,21,21,0,usable
+i am hungry,2,21,21,0,usable
+i am hungry,3,51,51,0,usable
+i am hungry,4,43,43,0,usable
+i am hungry,5,40,40,0,usable
+i am hungry,6,42,42,0,usable
+i am hungry,7,42,42,0,usable
+i am in dilemma what to do,1,36,35,0,usable
+i am in dilemma what to do,2,23,22,0,usable
+i am in dilemma what to do,3,21,20,0,usable
+i am in dilemma what to do,4,43,42,0,usable
+i am in dilemma what to do,5,51,50,0,usable
+i am in dilemma what to do,6,53,52,0,usable
+i am in dilemma what to do,7,40,39,0,usable
+i am not really sure,1,31,31,0,usable
+i am not really sure,2,21,21,0,usable
+i am not really sure,3,40,40,0,usable
+i am not really sure,4,32,32,0,usable
+i am not really sure,5,42,42,0,usable
+i am not really sure,6,33,33,0,usable
+i am not really sure,7,38,38,0,usable
+i am really grateful,1,31,31,0,usable
+i am really grateful,2,21,21,0,usable
+i am really grateful,3,53,53,0,usable
+i am really grateful,4,39,39,0,usable
+i am really grateful,5,48,48,0,usable
+i am really grateful,6,44,44,0,usable
+i am really grateful,7,54,54,0,usable
+i am sitting in the class,1,23,22,0,usable
+i am sitting in the class,2,13,12,0,too short (<16 frames)
+i am sitting in the class,3,32,31,0,usable
+i am sitting in the class,4,34,33,0,usable
+i am sitting in the class,5,37,36,0,usable
+i am sitting in the class,6,38,37,0,usable
+i am sitting in the class,7,38,37,0,usable
+i am so sorry to hear that,1,14,13,0,too short (<16 frames)
+i am so sorry to hear that,2,7,6,0,too short (<16 frames)
+i am so sorry to hear that,3,21,20,0,usable
+i am so sorry to hear that,4,16,15,0,too short (<16 frames)
+i am so sorry to hear that,5,23,22,0,usable
+i am so sorry to hear that,6,20,19,0,usable
+i am so sorry to hear that,7,20,19,0,usable
+i am suffering from fever,1,17,16,0,usable
+i am suffering from fever,2,17,16,0,usable
+i am suffering from fever,3,30,29,0,usable
+i am suffering from fever,4,23,22,0,usable
+i am suffering from fever,5,30,29,0,usable
+i am suffering from fever,6,31,30,0,usable
+i am suffering from fever,7,30,29,0,usable
+i am tired,1,23,22,0,usable
+i am tired,2,23,22,0,usable
+i am tired,3,20,19,0,usable
+i am tired,4,28,27,0,usable
+i am tired,5,30,29,0,usable
+i am tired,6,22,21,0,usable
+i am tired,7,33,32,0,usable
+i am very happy,1,20,19,0,usable
+i am very happy,2,14,13,0,too short (<16 frames)
+i am very happy,3,23,22,0,usable
+i am very happy,5,23,22,0,usable
+i am very happy,6,20,19,0,usable
+i am very happy,7,28,27,0,usable
+i can not help you there,1,41,41,0,usable
+i can not help you there,2,21,21,0,usable
+i can not help you there,3,44,44,0,usable
+i can not help you there,4,38,38,0,usable
+i can not help you there,5,41,41,0,usable
+i can not help you there,6,35,35,0,usable
+i can not help you there,7,52,52,0,usable
+i do not agree,1,19,18,0,usable
+i do not agree,2,13,12,0,too short (<16 frames)
+i do not agree,3,24,23,0,usable
+i do not agree,4,25,24,0,usable
+i do not agree,5,26,25,0,usable
+i do not agree,6,26,25,0,usable
+i do not agree,7,31,30,0,usable
+i do not like it,1,21,20,0,usable
+i do not like it,2,15,14,0,too short (<16 frames)
+i do not like it,3,28,27,0,usable
+i do not like it,4,23,22,0,usable
+i do not like it,5,26,25,0,usable
+i do not like it,6,26,25,0,usable
+i do not like it,7,27,26,0,usable
+i do not mean it,1,23,22,0,usable
+i do not mean it,2,21,20,0,usable
+i do not mean it,3,21,20,0,usable
+i do not mean it,4,32,31,0,usable
+i do not mean it,5,27,26,0,usable
+i do not mean it,6,24,23,0,usable
+i do not mean it,7,37,36,0,usable
+i enjoyed a lot,1,20,20,0,usable
+i enjoyed a lot,2,15,14,0,too short (<16 frames)
+i enjoyed a lot,3,25,24,0,usable
+i enjoyed a lot,4,20,19,0,usable
+i enjoyed a lot,5,30,29,0,usable
+i enjoyed a lot,6,23,22,0,usable
+i enjoyed a lot,7,26,25,0,usable
+i got hurt,1,15,14,0,too short (<16 frames)
+i got hurt,2,11,10,0,too short (<16 frames)
+i got hurt,3,19,18,0,usable
+i got hurt,4,18,17,0,usable
+i got hurt,5,20,19,0,usable
+i got hurt,6,18,17,0,usable
+i got hurt,7,23,22,0,usable
+i like you i love you,1,23,22,0,usable
+i like you i love you,2,23,22,0,usable
+i like you i love you,3,23,22,0,usable
+i like you i love you,4,23,22,0,usable
+i like you i love you,5,28,27,0,usable
+i like you i love you,6,21,20,0,usable
+i like you i love you,7,23,22,0,usable
+i need water,1,31,31,0,usable
+i need water,2,31,31,0,usable
+i need water,3,50,50,0,usable
+i need water,4,40,40,0,usable
+i need water,5,43,43,0,usable
+i need water,6,54,54,0,usable
+i need water,7,53,53,0,usable
+i promise,1,13,12,0,too short (<16 frames)
+i promise,2,13,12,0,too short (<16 frames)
+i promise,3,21,20,0,usable
+i promise,4,26,25,0,usable
+i promise,5,21,20,0,usable
+i promise,6,23,22,0,usable
+i promise,7,22,21,0,usable
+i really appreciate it,1,31,31,0,usable
+i really appreciate it,2,20,20,0,usable
+i really appreciate it,3,47,47,0,usable
+i really appreciate it,4,40,40,0,usable
+i really appreciate it,5,38,38,0,usable
+i really appreciate it,6,37,37,0,usable
+i really appreciate it,7,42,42,0,usable
+i somehow got to know about it,1,24,23,0,usable
+i somehow got to know about it,2,13,12,0,too short (<16 frames)
+i somehow got to know about it,3,28,27,0,usable
+i somehow got to know about it,4,25,24,0,usable
+i somehow got to know about it,5,35,34,0,usable
+i somehow got to know about it,6,34,33,0,usable
+i somehow got to know about it,7,29,28,0,usable
+i was stopped by some one,1,23,22,0,usable
+i was stopped by some one,2,20,20,0,usable
+i was stopped by some one,3,35,34,0,usable
+i was stopped by some one,4,34,33,0,usable
+i was stopped by some one,5,37,36,0,usable
+i was stopped by some one,6,33,32,0,usable
+i was stopped by some one,7,30,29,0,usable
+it does not make any difference to me,1,21,20,0,usable
+it does not make any difference to me,2,23,22,0,usable
+it does not make any difference to me,3,21,20,0,usable
+it does not make any difference to me,4,64,63,0,usable
+it does not make any difference to me,5,50,49,0,usable
+it does not make any difference to me,6,50,49,0,usable
+it does not make any difference to me,7,52,51,0,usable
+it was nice chatting with you,1,41,41,0,usable
+it was nice chatting with you,2,31,31,0,usable
+it was nice chatting with you,3,52,52,0,usable
+it was nice chatting with you,4,51,51,0,usable
+it was nice chatting with you,5,51,51,0,usable
+it was nice chatting with you,6,54,54,0,usable
+it was nice chatting with you,7,54,54,0,usable
+let him take time,1,23,22,0,usable
+let him take time,2,23,22,0,usable
+let him take time,3,20,19,0,usable
+let him take time,4,25,24,0,usable
+let him take time,5,34,33,0,usable
+let him take time,6,29,28,0,usable
+let him take time,7,26,25,0,usable
+my name is xxxxxxxx,1,31,31,0,usable
+my name is xxxxxxxx,2,21,21,0,usable
+my name is xxxxxxxx,3,36,36,0,usable
+my name is xxxxxxxx,4,23,23,0,usable
+my name is xxxxxxxx,5,29,29,0,usable
+my name is xxxxxxxx,6,27,27,0,usable
+my name is xxxxxxxx,7,35,35,0,usable
+nice to meet you,1,41,41,0,usable
+nice to meet you,2,21,21,0,usable
+nice to meet you,3,46,46,0,usable
+nice to meet you,4,45,45,0,usable
+nice to meet you,5,52,52,0,usable
+nice to meet you,6,38,38,0,usable
+pour some more water into the glass,1,24,23,0,usable
+pour some more water into the glass,2,19,18,0,usable
+pour some more water into the glass,3,24,23,0,usable
+pour some more water into the glass,4,23,22,0,usable
+pour some more water into the glass,5,23,22,0,usable
+pour some more water into the glass,6,22,21,0,usable
+pour some more water into the glass,7,23,22,0,usable
+prepare the bed,1,20,20,0,usable
+prepare the bed,2,18,17,0,usable
+prepare the bed,3,27,26,0,usable
+prepare the bed,4,23,22,0,usable
+prepare the bed,5,33,32,0,usable
+prepare the bed,6,26,25,0,usable
+prepare the bed,7,28,27,0,usable
+serve the food,1,16,15,0,too short (<16 frames)
+serve the food,2,16,15,0,too short (<16 frames)
+serve the food,3,25,24,0,usable
+serve the food,4,28,27,0,usable
+serve the food,5,32,31,0,usable
+serve the food,6,21,20,0,usable
+serve the food,7,23,22,0,usable
+shall we go outside,1,19,18,0,usable
+shall we go outside,2,14,13,0,too short (<16 frames)
+shall we go outside,3,23,22,0,usable
+shall we go outside,4,26,25,0,usable
+shall we go outside,5,26,25,0,usable
+shall we go outside,6,24,23,0,usable
+shall we go outside,7,29,28,0,usable
+speak softly,1,9,8,0,too short (<16 frames)
+speak softly,2,21,20,0,usable
+speak softly,3,24,23,0,usable
+speak softly,4,23,22,0,usable
+speak softly,5,27,26,0,usable
+speak softly,6,23,22,0,usable
+speak softly,7,21,20,0,usable
+take care of yourself,1,18,17,0,usable
+take care of yourself,2,13,12,0,too short (<16 frames)
+take care of yourself,3,21,20,0,usable
+take care of yourself,4,23,22,0,usable
+take care of yourself,5,27,26,0,usable
+take care of yourself,6,23,22,0,usable
+take care of yourself,7,27,26,0,usable
+tell me truth,1,16,15,0,too short (<16 frames)
+tell me truth,2,23,22,0,usable
+tell me truth,3,21,20,0,usable
+tell me truth,5,25,24,0,usable
+tell me truth,6,22,21,0,usable
+tell me truth,7,24,23,0,usable
+thank you so much,1,21,21,0,usable
+thank you so much,2,21,21,0,usable
+thank you so much,3,40,40,0,usable
+thank you so much,4,40,40,0,usable
+thank you so much,5,33,33,0,usable
+thank you so much,6,31,31,0,usable
+thank you so much,7,44,44,0,usable
+that is so kind of you,1,31,31,0,usable
+that is so kind of you,2,31,31,0,usable
+that is so kind of you,3,47,47,0,usable
+that is so kind of you,4,35,35,0,usable
+that is so kind of you,5,38,38,0,usable
+that is so kind of you,6,32,32,0,usable
+that is so kind of you,7,40,40,0,usable
+try to understand,1,23,22,0,usable
+try to understand,2,23,22,0,usable
+try to understand,3,20,19,0,usable
+try to understand,4,41,40,0,usable
+try to understand,5,39,38,0,usable
+try to understand,6,37,36,0,usable
+try to understand,7,41,40,0,usable
+turn on light turn off light,1,32,31,0,usable
+turn on light turn off light,2,23,22,0,usable
+turn on light turn off light,3,20,19,0,usable
+turn on light turn off light,4,32,31,0,usable
+turn on light turn off light,5,39,38,0,usable
+turn on light turn off light,6,29,28,0,usable
+turn on light turn off light,7,35,34,0,usable
+we are all with you,1,23,22,0,usable
+we are all with you,2,16,15,0,too short (<16 frames)
+we are all with you,3,25,24,0,usable
+we are all with you,4,24,23,0,usable
+we are all with you,5,33,32,0,usable
+we are all with you,6,29,28,0,usable
+we are all with you,7,26,25,0,usable
+wear the shirt,1,17,16,0,usable
+wear the shirt,2,17,16,0,usable
+wear the shirt,3,26,25,0,usable
+wear the shirt,4,23,22,0,usable
+wear the shirt,5,30,29,0,usable
+wear the shirt,6,34,33,0,usable
+wear the shirt,7,32,31,0,usable
+what are you doing,1,31,31,0,usable
+what are you doing,2,21,21,0,usable
+what are you doing,3,37,37,0,usable
+what are you doing,4,38,38,0,usable
+what are you doing,5,45,45,0,usable
+what are you doing,6,40,40,0,usable
+what are you doing,7,38,38,0,usable
+what did you tell him,1,13,12,0,too short (<16 frames)
+what did you tell him,2,19,18,0,usable
+what did you tell him,3,20,19,0,usable
+what did you tell him,4,19,18,0,usable
+what did you tell him,5,20,19,0,usable
+what did you tell him,6,25,24,0,usable
+what did you tell him,7,25,24,0,usable
+what do you do,1,21,21,0,usable
+what do you do,2,21,21,0,usable
+what do you do,3,37,37,0,usable
+what do you do,4,36,36,0,usable
+what do you do,5,40,40,0,usable
+what do you do,6,36,36,0,usable
+what do you think,1,41,41,0,usable
+what do you think,2,11,11,0,too short (<16 frames)
+what do you think,3,32,32,0,usable
+what do you think,4,30,30,0,usable
+what do you think,5,40,40,0,usable
+what do you think,6,35,35,0,usable
+what do you think,7,40,40,0,usable
+what do you want to become,1,21,20,0,usable
+what do you want to become,2,15,14,0,too short (<16 frames)
+what do you want to become,3,25,24,0,usable
+what do you want to become,4,23,22,0,usable
+what do you want to become,5,29,28,0,usable
+what do you want to become,6,24,23,0,usable
+what do you want to become,7,27,26,0,usable
+what happened,2,19,18,0,usable
+what happened,3,23,22,0,usable
+what happened,4,16,15,0,too short (<16 frames)
+what happened,5,22,21,0,usable
+what happened,6,23,22,0,usable
+what happened,7,22,21,0,usable
+what have you planned for your career,1,16,15,0,too short (<16 frames)
+what have you planned for your career,2,10,9,0,too short (<16 frames)
+what have you planned for your career,3,23,22,0,usable
+what is your phone number,1,31,31,0,usable
+what is your phone number,2,21,21,0,usable
+what is your phone number,3,47,47,0,usable
+what is your phone number,4,56,56,0,usable
+what is your phone number,5,54,54,0,usable
+what is your phone number,6,45,45,0,usable
+what is your phone number,7,59,59,0,usable
+what you want,1,41,41,0,usable
+what you want,2,11,11,0,too short (<16 frames)
+what you want,3,37,37,0,usable
+what you want,4,42,42,0,usable
+what you want,5,38,38,0,usable
+what you want,6,38,38,0,usable
+what you want,7,36,36,0,usable
+when will the train leave,1,20,19,0,usable
+when will the train leave,2,11,10,0,too short (<16 frames)
+when will the train leave,3,23,22,0,usable
+when will the train leave,4,23,22,0,usable
+when will the train leave,5,21,20,0,usable
+when will the train leave,6,21,20,0,usable
+when will the train leave,7,22,21,0,usable
+where are you from,1,21,21,0,usable
+where are you from,2,11,11,0,too short (<16 frames)
+where are you from,3,39,39,0,usable
+where are you from,4,38,38,0,usable
+where are you from,5,38,38,0,usable
+where are you from,6,39,39,0,usable
+where are you from,7,48,48,0,usable
+which collegeschool are you from,1,11,10,0,too short (<16 frames)
+which collegeschool are you from,2,8,7,0,too short (<16 frames)
+which collegeschool are you from,3,17,16,0,usable
+which collegeschool are you from,4,19,18,0,usable
+which collegeschool are you from,5,23,22,0,usable
+which collegeschool are you from,6,25,24,0,usable
+which collegeschool are you from,7,20,19,0,usable
+who are you,1,12,11,0,too short (<16 frames)
+who are you,2,12,11,0,too short (<16 frames)
+who are you,3,18,17,0,usable
+who are you,4,17,16,0,usable
+who are you,5,16,15,0,too short (<16 frames)
+who are you,6,19,18,0,usable
+who are you,7,23,22,0,usable
+why are you angry,1,14,13,0,too short (<16 frames)
+why are you angry,2,14,13,0,too short (<16 frames)
+why are you angry,3,21,20,0,usable
+why are you angry,4,23,22,0,usable
+why are you angry,5,24,23,0,usable
+why are you angry,6,25,24,0,usable
+why are you angry,7,24,23,0,usable
+why are you crying,1,19,18,0,usable
+why are you crying,2,14,13,0,too short (<16 frames)
+why are you crying,3,25,24,0,usable
+why are you crying,4,25,24,0,usable
+why are you crying,5,21,20,0,usable
+why are you crying,6,23,22,0,usable
+why are you crying,7,25,24,0,usable
+why are you disappointed,1,15,14,0,too short (<16 frames)
+why are you disappointed,2,15,14,0,too short (<16 frames)
+why are you disappointed,3,18,17,0,usable
+why are you disappointed,4,23,22,0,usable
+why are you disappointed,5,19,18,0,usable
+why are you disappointed,6,19,18,0,usable
+why are you disappointed,7,21,20,0,usable
+you are bad,1,8,7,0,too short (<16 frames)
+you are bad,2,8,7,0,too short (<16 frames)
+you are bad,3,17,16,0,usable
+you are bad,4,18,17,0,usable
+you are bad,5,18,17,0,usable
+you are bad,6,17,16,0,usable
+you are bad,7,14,13,0,too short (<16 frames)
+you are good,1,17,16,0,usable
+you are good,2,10,9,0,too short (<16 frames)
+you are good,3,21,20,0,usable
+you are good,4,23,22,0,usable
+you are good,5,22,21,0,usable
+you are good,6,22,21,0,usable
+you are good,7,24,23,0,usable
+you are welcome,1,13,12,0,too short (<16 frames)
+you are welcome,2,22,21,0,usable
+you are welcome,3,30,29,0,usable
+you are welcome,4,23,22,0,usable
+you are welcome,5,35,34,0,usable
+you are welcome,6,28,27,0,usable
+you are welcome,7,35,34,0,usable
+you can do it,1,19,18,0,usable
+you can do it,2,13,12,0,too short (<16 frames)
+you can do it,3,23,22,0,usable
+you can do it,4,23,22,0,usable
+you can do it,5,23,22,0,usable
+you can do it,6,21,20,0,usable
+you can do it,7,20,19,0,usable
+"you do anything, i do not care",1,23,22,0,usable
+"you do anything, i do not care",2,15,14,0,too short (<16 frames)
+"you do anything, i do not care",3,24,23,0,usable
+"you do anything, i do not care",5,32,31,0,usable
+"you do anything, i do not care",6,30,29,0,usable
+"you do anything, i do not care",7,26,25,0,usable
+"you need a medicine, take this one",1,32,31,0,usable
+"you need a medicine, take this one",2,23,22,0,usable
+"you need a medicine, take this one",3,21,20,0,usable
+"you need a medicine, take this one",4,49,48,0,usable
+"you need a medicine, take this one",5,64,63,0,usable
+"you need a medicine, take this one",6,46,45,0,usable
+"you need a medicine, take this one",7,48,47,0,usable
